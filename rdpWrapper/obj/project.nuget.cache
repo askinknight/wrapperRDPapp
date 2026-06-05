@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "uRzhLPMsJ6E=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\RD\\Downloads\\rdpWrapper\\rdpWrapper\\rdpWrapper.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\RD\\.nuget\\packages\\costura.fody\\4.1.0\\costura.fody.4.1.0.nupkg.sha512",
+    "C:\\Users\\RD\\.nuget\\packages\\fody\\6.9.3\\fody.6.9.3.nupkg.sha512",
+    "C:\\Users\\RD\\.nuget\\packages\\microsoft.csharp\\4.7.0\\microsoft.csharp.4.7.0.nupkg.sha512",
+    "C:\\Users\\RD\\.nuget\\packages\\sergiye.common\\1.0.9577\\sergiye.common.1.0.9577.nupkg.sha512",
+    "C:\\Users\\RD\\.nuget\\packages\\sergiye.common.ui\\1.0.9577\\sergiye.common.ui.1.0.9577.nupkg.sha512",
+    "C:\\Users\\RD\\.nuget\\packages\\system.data.datasetextensions\\4.5.0\\system.data.datasetextensions.4.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}

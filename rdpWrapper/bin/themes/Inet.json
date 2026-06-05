@@ -1,0 +1,12 @@
+{
+  "DisplayName": "INET",
+  "DarkMode": false,
+  "BackgroundColor": "#FFFFFF",         
+  "ForegroundColor": "#4D4D4D",         
+  "HyperlinkColor": "#7AC943",          
+  "SelectedBackgroundColor": "#DFF0D8", 
+  "SelectedForegroundColor": "#2E7D32", 
+  "LineColor": "#CCCCCC",               
+  "StrongLineColor": "#7AC943",         
+  "WarnColor": "#FF5722"                
+}

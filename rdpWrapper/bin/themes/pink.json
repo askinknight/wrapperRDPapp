@@ -1,0 +1,12 @@
+{
+  "DisplayName": "Pink Delight Bright",
+  "DarkMode": false,
+  "BackgroundColor": "#FFE6F0",         
+  "ForegroundColor": "#FF1493",         
+  "HyperlinkColor": "#FF69B4",          
+  "SelectedBackgroundColor": "#FFB6C1", 
+  "SelectedForegroundColor": "#800040", 
+  "LineColor": "#FF99CC",               
+  "StrongLineColor": "#FF66AA",         
+  "WarnColor": "#FF007F"                
+}
