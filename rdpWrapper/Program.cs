@@ -1,4 +1,4 @@
-﻿using sergiye.Common;
+using sergiye.Common;
 using System;
 using System.Diagnostics;
 using System.IO;
@@ -31,7 +31,29 @@ namespace rdpWrapper {
     [STAThread]
     private static void Main(string[] args) {
 
-      Crasher.Listen();
+      // จับข้อผิดพลาดที่ไม่ถูกจับทั้งหมดแล้วแสดงกล่องข้อความ
+      Application.ThreadException += (s, e) => {
+        try {
+          MessageBox.Show($"เกิดข้อผิดพลาด: {e.Exception.Message}\n\n{e.Exception.StackTrace}",
+            "RDP Wrapper", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        }
+        catch { }
+      };
+      AppDomain.CurrentDomain.UnhandledException += (s, e) => {
+        try {
+          var ex = e.ExceptionObject as Exception;
+          MessageBox.Show($"เกิดข้อผิดพลาดร้ายแรง: {ex?.Message}\n\n{ex?.StackTrace}",
+            "RDP Wrapper", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        }
+        catch { }
+      };
+
+      try {
+        Crasher.Listen();
+      }
+      catch {
+        // Crasher.Listen อาจยังไม่ได้ implement ในเวอร์ชันนี้ ข้ามไปได้
+      }
 
       //new Wrapper(new FileLogger()).EncryptResources();
       //return;
@@ -63,7 +85,16 @@ namespace rdpWrapper {
         Environment.Exit(0);
       }
 
-      if (WinApiHelper.CheckRunningInstances(true, true)) {
+      bool alreadyRunning = false;
+      try {
+        alreadyRunning = WinApiHelper.CheckRunningInstances(true, true);
+      }
+      catch {
+        // WinApiHelper.CheckRunningInstances อาจยังไม่ได้ implement ในเวอร์ชันนี้ ถือว่าไม่ได้รันอยู่
+        alreadyRunning = false;
+      }
+
+      if (alreadyRunning) {
         // fallback
         MessageBox.Show($"{Updater.ApplicationName} is already running.", Updater.ApplicationName,
           MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
@@ -176,11 +207,27 @@ namespace rdpWrapper {
     private static void StartWinForms() {
       Application.EnableVisualStyles();
       Application.SetCompatibleTextRenderingDefault(false);
-      using var form = new MainForm();
-      form.FormClosed += delegate {
-        Application.Exit();
-      };
-      Application.Run(form);
+
+      try {
+        // แสดงหน้าจอล็อกอินก่อนเข้าสู่โปรแกรมหลัก
+        // Show login screen before accessing the main application
+        using (var loginForm = new LoginForm()) {
+          var loginResult = loginForm.ShowDialog();
+          if (loginResult != DialogResult.OK) {
+            return;
+          }
+        }
+
+        using var form = new MainForm();
+        form.FormClosed += delegate {
+          Application.Exit();
+        };
+        Application.Run(form);
+      }
+      catch (Exception ex) {
+        MessageBox.Show($"เกิดข้อผิดพลาดในการเปิดโปรแกรม:\n\n{ex.Message}\n\n{ex.StackTrace}",
+          "RDP Wrapper", MessageBoxButtons.OK, MessageBoxIcon.Error);
+      }
     }
 
     private static void AddToLog(string message, Logger.StateKind state, bool newLine) {

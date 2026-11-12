@@ -1,4 +1,4 @@
-﻿using System.Windows.Forms;
+using System.Windows.Forms;
 
 namespace rdpWrapper {
   partial class MainForm {
@@ -57,6 +57,7 @@ namespace rdpWrapper {
       this.toolStripMenuItem2 = new System.Windows.Forms.ToolStripSeparator();
       this.exitToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
       this.toolsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+      this.apiStatusMenuItem = new System.Windows.Forms.ToolStripMenuItem();
       this.installMenuItem = new System.Windows.Forms.ToolStripMenuItem();
       this.uninstallMenuItem = new System.Windows.Forms.ToolStripMenuItem();
       this.restartServiceMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -91,49 +92,49 @@ namespace rdpWrapper {
       // cbxSingleSessionPerUser
       // 
       this.cbxSingleSessionPerUser.AutoSize = true;
-      this.cbxSingleSessionPerUser.Location = new System.Drawing.Point(4, 42);
+      this.cbxSingleSessionPerUser.Location = new System.Drawing.Point(12, 50);
       this.cbxSingleSessionPerUser.Name = "cbxSingleSessionPerUser";
-      this.cbxSingleSessionPerUser.Size = new System.Drawing.Size(134, 17);
+      this.cbxSingleSessionPerUser.Size = new System.Drawing.Size(320, 22);
       this.cbxSingleSessionPerUser.TabIndex = 1;
-      this.cbxSingleSessionPerUser.Text = "Single session per user";
+      this.cbxSingleSessionPerUser.Text = "จำกัด 1 เซสชันต่อผู้ใช้ (Single session per user)";
       // 
       // cbxAllowTSConnections
       // 
       this.cbxAllowTSConnections.AutoSize = true;
-      this.cbxAllowTSConnections.Location = new System.Drawing.Point(4, 23);
+      this.cbxAllowTSConnections.Location = new System.Drawing.Point(12, 24);
       this.cbxAllowTSConnections.Name = "cbxAllowTSConnections";
-      this.cbxAllowTSConnections.Size = new System.Drawing.Size(142, 17);
+      this.cbxAllowTSConnections.Size = new System.Drawing.Size(320, 22);
       this.cbxAllowTSConnections.TabIndex = 0;
-      this.cbxAllowTSConnections.Text = "Enable Remote Desktop";
+      this.cbxAllowTSConnections.Text = "เปิดใช้งาน Remote Desktop (Enable RDP)";
       // 
       // cbDontDisplayLastUser
       // 
       this.cbDontDisplayLastUser.AutoSize = true;
-      this.cbDontDisplayLastUser.Location = new System.Drawing.Point(4, 62);
+      this.cbDontDisplayLastUser.Location = new System.Drawing.Point(12, 76);
       this.cbDontDisplayLastUser.Name = "cbDontDisplayLastUser";
-      this.cbDontDisplayLastUser.Size = new System.Drawing.Size(161, 17);
+      this.cbDontDisplayLastUser.Size = new System.Drawing.Size(320, 22);
       this.cbDontDisplayLastUser.TabIndex = 2;
-      this.cbDontDisplayLastUser.Text = "Do not display last username";
+      this.cbDontDisplayLastUser.Text = "ซ่อนชื่อผู้ใช้ล่าสุดที่หน้าจอ (Hide last username)";
       // 
       // rgNLAOptions
       // 
       this.rgNLAOptions.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-      this.rgNLAOptions.Location = new System.Drawing.Point(184, 77);
+      this.rgNLAOptions.Location = new System.Drawing.Point(345, 96);
       this.rgNLAOptions.Name = "rgNLAOptions";
-      this.rgNLAOptions.Size = new System.Drawing.Size(179, 21);
+      this.rgNLAOptions.Size = new System.Drawing.Size(320, 24);
       this.rgNLAOptions.TabIndex = 13;
       // 
       // rgShadowOptions
       // 
       this.rgShadowOptions.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-      this.rgShadowOptions.Location = new System.Drawing.Point(184, 115);
+      this.rgShadowOptions.Location = new System.Drawing.Point(345, 147);
       this.rgShadowOptions.Name = "rgShadowOptions";
-      this.rgShadowOptions.Size = new System.Drawing.Size(179, 21);
+      this.rgShadowOptions.Size = new System.Drawing.Size(320, 24);
       this.rgShadowOptions.TabIndex = 15;
       // 
       // numRDPPort
       // 
-      this.numRDPPort.Location = new System.Drawing.Point(283, 17);
+      this.numRDPPort.Location = new System.Drawing.Point(520, 22);
       this.numRDPPort.Maximum = new decimal(new int[] {
             65535,
             0,
@@ -145,7 +146,7 @@ namespace rdpWrapper {
             0,
             0});
       this.numRDPPort.Name = "numRDPPort";
-      this.numRDPPort.Size = new System.Drawing.Size(80, 20);
+      this.numRDPPort.Size = new System.Drawing.Size(145, 24);
       this.numRDPPort.TabIndex = 9;
       this.numRDPPort.Value = new decimal(new int[] {
             3389,
@@ -156,29 +157,29 @@ namespace rdpWrapper {
       // lRDPPort
       // 
       this.lRDPPort.AutoSize = true;
-      this.lRDPPort.Location = new System.Drawing.Point(183, 19);
+      this.lRDPPort.Location = new System.Drawing.Point(345, 25);
       this.lRDPPort.Name = "lRDPPort";
-      this.lRDPPort.Size = new System.Drawing.Size(55, 13);
+      this.lRDPPort.Size = new System.Drawing.Size(155, 18);
       this.lRDPPort.TabIndex = 8;
-      this.lRDPPort.Text = "RDP Port:";
+      this.lRDPPort.Text = "พอร์ต RDP (RDP Port):";
       // 
       // cbxHonorLegacy
       // 
       this.cbxHonorLegacy.AutoSize = true;
-      this.cbxHonorLegacy.Location = new System.Drawing.Point(4, 82);
+      this.cbxHonorLegacy.Location = new System.Drawing.Point(12, 102);
       this.cbxHonorLegacy.Name = "cbxHonorLegacy";
-      this.cbxHonorLegacy.Size = new System.Drawing.Size(169, 17);
+      this.cbxHonorLegacy.Size = new System.Drawing.Size(320, 22);
       this.cbxHonorLegacy.TabIndex = 3;
-      this.cbxHonorLegacy.Text = "Allow to start custom programs";
+      this.cbxHonorLegacy.Text = "อนุญาตเริ่มโปรแกรมที่กำหนด (Custom programs)";
       // 
       // btnRestartService
       // 
       this.btnRestartService.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-      this.btnRestartService.Location = new System.Drawing.Point(299, 12);
+      this.btnRestartService.Location = new System.Drawing.Point(520, 16);
       this.btnRestartService.Name = "btnRestartService";
-      this.btnRestartService.Size = new System.Drawing.Size(67, 23);
+      this.btnRestartService.Size = new System.Drawing.Size(145, 27);
       this.btnRestartService.TabIndex = 3;
-      this.btnRestartService.Text = "Restart";
+      this.btnRestartService.Text = "รีสตาร์ทบริการ (Restart)";
       this.btnRestartService.Click += new System.EventHandler(this.btnRestartService_Click);
       // 
       // gbxGeneralSettings
@@ -202,105 +203,105 @@ namespace rdpWrapper {
       this.gbxGeneralSettings.Controls.Add(this.cbxAllowTSConnections);
       this.gbxGeneralSettings.Controls.Add(this.cbxSingleSessionPerUser);
       this.gbxGeneralSettings.Dock = System.Windows.Forms.DockStyle.Top;
-      this.gbxGeneralSettings.Location = new System.Drawing.Point(0, 109);
+      this.gbxGeneralSettings.Location = new System.Drawing.Point(0, 134);
       this.gbxGeneralSettings.Name = "gbxGeneralSettings";
-      this.gbxGeneralSettings.Size = new System.Drawing.Size(372, 176);
+      this.gbxGeneralSettings.Size = new System.Drawing.Size(680, 238);
       this.gbxGeneralSettings.TabIndex = 2;
       this.gbxGeneralSettings.TabStop = false;
-      this.gbxGeneralSettings.Text = "General settings";
+      this.gbxGeneralSettings.Text = "การตั้งค่าระบบ RDP (General Settings)";
       // 
       // cbxRestrictUsbRedirection
       // 
       this.cbxRestrictClientUsbRedirection.AutoSize = true;
-      this.cbxRestrictClientUsbRedirection.Location = new System.Drawing.Point(183, 159);
+      this.cbxRestrictClientUsbRedirection.Location = new System.Drawing.Point(345, 206);
       this.cbxRestrictClientUsbRedirection.Name = "cbxRestrictUsbRedirection";
-      this.cbxRestrictClientUsbRedirection.Size = new System.Drawing.Size(167, 17);
+      this.cbxRestrictClientUsbRedirection.Size = new System.Drawing.Size(320, 22);
       this.cbxRestrictClientUsbRedirection.TabIndex = 17;
-      this.cbxRestrictClientUsbRedirection.Text = "Restrict client USB redirection";
+      this.cbxRestrictClientUsbRedirection.Text = "จำกัดการเชื่อมต่อ USB (Restrict USB)";
       // 
       // cbxDontDisplayWarning
       // 
       this.cbxDontDisplaySecurityWarning.AutoSize = true;
-      this.cbxDontDisplaySecurityWarning.Location = new System.Drawing.Point(183, 140);
+      this.cbxDontDisplaySecurityWarning.Location = new System.Drawing.Point(345, 180);
       this.cbxDontDisplaySecurityWarning.Name = "cbxDontDisplayWarning";
-      this.cbxDontDisplaySecurityWarning.Size = new System.Drawing.Size(192, 17);
+      this.cbxDontDisplaySecurityWarning.Size = new System.Drawing.Size(320, 22);
       this.cbxDontDisplaySecurityWarning.TabIndex = 16;
-      this.cbxDontDisplaySecurityWarning.Text = "Do not display client security warning";
+      this.cbxDontDisplaySecurityWarning.Text = "ซ่อนการเตือนความปลอดภัย (Hide warnings)";
       // 
       // lblMaxConnections
       // 
       this.lblMaxConnections.AutoSize = true;
-      this.lblMaxConnections.Location = new System.Drawing.Point(183, 43);
+      this.lblMaxConnections.Location = new System.Drawing.Point(345, 51);
       this.lblMaxConnections.Name = "lblMaxConnections";
-      this.lblMaxConnections.Size = new System.Drawing.Size(91, 13);
+      this.lblMaxConnections.Size = new System.Drawing.Size(165, 18);
       this.lblMaxConnections.TabIndex = 10;
-      this.lblMaxConnections.Text = "Max connections:";
+      this.lblMaxConnections.Text = "จำนวนเชื่อมต่อสูงสุด:";
       // 
       // numMaxConnections
       // 
-      this.numMaxConnections.Location = new System.Drawing.Point(283, 41);
+      this.numMaxConnections.Location = new System.Drawing.Point(520, 48);
       this.numMaxConnections.Maximum = new decimal(new int[] {
             999999,
             0,
             0,
             0});
       this.numMaxConnections.Name = "numMaxConnections";
-      this.numMaxConnections.Size = new System.Drawing.Size(80, 20);
+      this.numMaxConnections.Size = new System.Drawing.Size(145, 24);
       this.numMaxConnections.TabIndex = 11;
-      // 
-      // cbxAllowAudioCapture
-      // 
-      this.cbxAllowAudioCapture.AutoSize = true;
-      this.cbxAllowAudioCapture.Location = new System.Drawing.Point(4, 121);
-      this.cbxAllowAudioCapture.Name = "cbxAllowAudioCapture";
-      this.cbxAllowAudioCapture.Size = new System.Drawing.Size(147, 17);
-      this.cbxAllowAudioCapture.TabIndex = 5;
-      this.cbxAllowAudioCapture.Text = "Allow client audio capture";
-      // 
-      // cbxAllowVideoCapture
-      // 
-      this.cbxAllowVideoCapture.AutoSize = true;
-      this.cbxAllowVideoCapture.Location = new System.Drawing.Point(4, 140);
-      this.cbxAllowVideoCapture.Name = "cbxAllowVideoCapture";
-      this.cbxAllowVideoCapture.Size = new System.Drawing.Size(147, 17);
-      this.cbxAllowVideoCapture.TabIndex = 6;
-      this.cbxAllowVideoCapture.Text = "Allow client video capture";
-      // 
-      // cbxAllowPnp
-      // 
-      this.cbxAllowPnp.AutoSize = true;
-      this.cbxAllowPnp.Location = new System.Drawing.Point(4, 159);
-      this.cbxAllowPnp.Name = "cbxAllowPnp";
-      this.cbxAllowPnp.Size = new System.Drawing.Size(114, 17);
-      this.cbxAllowPnp.TabIndex = 7;
-      this.cbxAllowPnp.Text = "Allow PNP redirect";
       // 
       // cbxAllowPlaybackRedirect
       // 
       this.cbxAllowPlaybackRedirect.AutoSize = true;
-      this.cbxAllowPlaybackRedirect.Location = new System.Drawing.Point(4, 101);
+      this.cbxAllowPlaybackRedirect.Location = new System.Drawing.Point(12, 128);
       this.cbxAllowPlaybackRedirect.Name = "cbxAllowPlaybackRedirect";
-      this.cbxAllowPlaybackRedirect.Size = new System.Drawing.Size(158, 17);
+      this.cbxAllowPlaybackRedirect.Size = new System.Drawing.Size(320, 22);
       this.cbxAllowPlaybackRedirect.TabIndex = 4;
-      this.cbxAllowPlaybackRedirect.Text = "Allow host playback redirect";
+      this.cbxAllowPlaybackRedirect.Text = "เปิดระบบเสียงจากเครื่องแม่ข่าย (Audio playback)";
+      // 
+      // cbxAllowAudioCapture
+      // 
+      this.cbxAllowAudioCapture.AutoSize = true;
+      this.cbxAllowAudioCapture.Location = new System.Drawing.Point(12, 154);
+      this.cbxAllowAudioCapture.Name = "cbxAllowAudioCapture";
+      this.cbxAllowAudioCapture.Size = new System.Drawing.Size(320, 22);
+      this.cbxAllowAudioCapture.TabIndex = 5;
+      this.cbxAllowAudioCapture.Text = "อนุญาตส่งเสียงไมโครโฟนเข้ามา (Audio capture)";
+      // 
+      // cbxAllowVideoCapture
+      // 
+      this.cbxAllowVideoCapture.AutoSize = true;
+      this.cbxAllowVideoCapture.Location = new System.Drawing.Point(12, 180);
+      this.cbxAllowVideoCapture.Name = "cbxAllowVideoCapture";
+      this.cbxAllowVideoCapture.Size = new System.Drawing.Size(320, 22);
+      this.cbxAllowVideoCapture.TabIndex = 6;
+      this.cbxAllowVideoCapture.Text = "อนุญาตส่งสัญญาณกล้องเว็บแคม (Video capture)";
+      // 
+      // cbxAllowPnp
+      // 
+      this.cbxAllowPnp.AutoSize = true;
+      this.cbxAllowPnp.Location = new System.Drawing.Point(12, 206);
+      this.cbxAllowPnp.Name = "cbxAllowPnp";
+      this.cbxAllowPnp.Size = new System.Drawing.Size(320, 22);
+      this.cbxAllowPnp.TabIndex = 7;
+      this.cbxAllowPnp.Text = "อนุญาตอุปกรณ์ Plug & Play (PNP redirect)";
       // 
       // lblShadowMode
       // 
       this.lblShadowMode.AutoSize = true;
-      this.lblShadowMode.Location = new System.Drawing.Point(180, 102);
+      this.lblShadowMode.Location = new System.Drawing.Point(345, 127);
       this.lblShadowMode.Name = "lblShadowMode";
-      this.lblShadowMode.Size = new System.Drawing.Size(130, 13);
+      this.lblShadowMode.Size = new System.Drawing.Size(320, 18);
       this.lblShadowMode.TabIndex = 14;
-      this.lblShadowMode.Text = "Session Shadowing Mode";
+      this.lblShadowMode.Text = "โหมดควบคุมระยะไกล (Shadowing):";
       // 
       // lblAuthMode
       // 
       this.lblAuthMode.AutoSize = true;
-      this.lblAuthMode.Location = new System.Drawing.Point(181, 63);
+      this.lblAuthMode.Location = new System.Drawing.Point(345, 76);
       this.lblAuthMode.Name = "lblAuthMode";
-      this.lblAuthMode.Size = new System.Drawing.Size(105, 13);
+      this.lblAuthMode.Size = new System.Drawing.Size(320, 18);
       this.lblAuthMode.TabIndex = 12;
-      this.lblAuthMode.Text = "Authentication Mode";
+      this.lblAuthMode.Text = "โหมดการยืนยันตัวตน (Authentication):";
       // 
       // gbxStatus
       // 
@@ -319,30 +320,30 @@ namespace rdpWrapper {
       this.gbxStatus.Dock = System.Windows.Forms.DockStyle.Top;
       this.gbxStatus.Location = new System.Drawing.Point(0, 24);
       this.gbxStatus.Name = "gbxStatus";
-      this.gbxStatus.Size = new System.Drawing.Size(372, 85);
+      this.gbxStatus.Size = new System.Drawing.Size(680, 110);
       this.gbxStatus.TabIndex = 1;
       this.gbxStatus.TabStop = false;
-      this.gbxStatus.Text = "Diagnostics";
+      this.gbxStatus.Text = "สถานะการทำงานและวินิจฉัยระบบ (Diagnostics & Status)";
       // 
       // btnInstall
       // 
       this.btnInstall.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-      this.btnInstall.Location = new System.Drawing.Point(299, 36);
+      this.btnInstall.Location = new System.Drawing.Point(520, 46);
       this.btnInstall.Name = "btnInstall";
-      this.btnInstall.Size = new System.Drawing.Size(67, 23);
+      this.btnInstall.Size = new System.Drawing.Size(145, 27);
       this.btnInstall.TabIndex = 7;
-      this.btnInstall.Text = "Install";
+      this.btnInstall.Text = "ติดตั้ง (Install)";
       this.btnInstall.Visible = false;
       this.btnInstall.Click += new System.EventHandler(this.btnInstall_Click);
       // 
       // btnGenerate
       // 
       this.btnGenerate.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-      this.btnGenerate.Location = new System.Drawing.Point(299, 60);
+      this.btnGenerate.Location = new System.Drawing.Point(520, 76);
       this.btnGenerate.Name = "btnGenerate";
-      this.btnGenerate.Size = new System.Drawing.Size(67, 23);
+      this.btnGenerate.Size = new System.Drawing.Size(145, 27);
       this.btnGenerate.TabIndex = 11;
-      this.btnGenerate.Text = "Generate";
+      this.btnGenerate.Text = "สร้างไฟล์ ini (Generate)";
       this.btnGenerate.Click += new System.EventHandler(this.btnGenerate_Click);
       // 
       // txtServiceVersion
@@ -350,94 +351,94 @@ namespace rdpWrapper {
       this.txtServiceVersion.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
       this.txtServiceVersion.BorderStyle = System.Windows.Forms.BorderStyle.None;
-      this.txtServiceVersion.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-      this.txtServiceVersion.Location = new System.Drawing.Point(150, 21);
+      this.txtServiceVersion.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+      this.txtServiceVersion.Location = new System.Drawing.Point(275, 25);
       this.txtServiceVersion.Name = "txtServiceVersion";
       this.txtServiceVersion.ReadOnly = true;
-      this.txtServiceVersion.Size = new System.Drawing.Size(113, 13);
+      this.txtServiceVersion.Size = new System.Drawing.Size(235, 16);
       this.txtServiceVersion.TabIndex = 2;
       this.txtServiceVersion.TabStop = false;
       // 
       // lblSupported
       // 
       this.lblSupported.AutoSize = true;
-      this.lblSupported.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+      this.lblSupported.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
       this.lblSupported.ForeColor = System.Drawing.Color.Red;
-      this.lblSupported.Location = new System.Drawing.Point(150, 64);
+      this.lblSupported.Location = new System.Drawing.Point(275, 79);
       this.lblSupported.Name = "lblSupported";
-      this.lblSupported.Size = new System.Drawing.Size(93, 13);
+      this.lblSupported.Size = new System.Drawing.Size(100, 15);
       this.lblSupported.TabIndex = 10;
       this.lblSupported.Text = "[not supported]";
       // 
       // lblListenerStateValue
       // 
       this.lblListenerStateValue.AutoSize = true;
-      this.lblListenerStateValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+      this.lblListenerStateValue.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
       this.lblListenerStateValue.ForeColor = System.Drawing.Color.Red;
-      this.lblListenerStateValue.Location = new System.Drawing.Point(60, 64);
+      this.lblListenerStateValue.Location = new System.Drawing.Point(140, 79);
       this.lblListenerStateValue.Name = "lblListenerStateValue";
-      this.lblListenerStateValue.Size = new System.Drawing.Size(60, 13);
+      this.lblListenerStateValue.Size = new System.Drawing.Size(60, 15);
       this.lblListenerStateValue.TabIndex = 9;
       this.lblListenerStateValue.Text = "Unknown";
       // 
       // lblServiceStateValue
       // 
       this.lblServiceStateValue.AutoSize = true;
-      this.lblServiceStateValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+      this.lblServiceStateValue.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
       this.lblServiceStateValue.ForeColor = System.Drawing.Color.Red;
-      this.lblServiceStateValue.Location = new System.Drawing.Point(60, 21);
+      this.lblServiceStateValue.Location = new System.Drawing.Point(140, 25);
       this.lblServiceStateValue.Name = "lblServiceStateValue";
-      this.lblServiceStateValue.Size = new System.Drawing.Size(60, 13);
+      this.lblServiceStateValue.Size = new System.Drawing.Size(60, 15);
       this.lblServiceStateValue.TabIndex = 1;
       this.lblServiceStateValue.Text = "Unknown";
       // 
       // lblWrapperVersion
       // 
       this.lblWrapperVersion.AutoSize = true;
-      this.lblWrapperVersion.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
-      this.lblWrapperVersion.Location = new System.Drawing.Point(150, 42);
+      this.lblWrapperVersion.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
+      this.lblWrapperVersion.Location = new System.Drawing.Point(275, 52);
       this.lblWrapperVersion.Name = "lblWrapperVersion";
-      this.lblWrapperVersion.Size = new System.Drawing.Size(47, 13);
+      this.lblWrapperVersion.Size = new System.Drawing.Size(47, 15);
       this.lblWrapperVersion.TabIndex = 6;
       this.lblWrapperVersion.Text = "1.0.0.0";
       // 
       // lblWrapperStateValue
       // 
       this.lblWrapperStateValue.AutoSize = true;
-      this.lblWrapperStateValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
+      this.lblWrapperStateValue.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
       this.lblWrapperStateValue.ForeColor = System.Drawing.Color.Red;
-      this.lblWrapperStateValue.Location = new System.Drawing.Point(60, 42);
+      this.lblWrapperStateValue.Location = new System.Drawing.Point(140, 52);
       this.lblWrapperStateValue.Name = "lblWrapperStateValue";
-      this.lblWrapperStateValue.Size = new System.Drawing.Size(60, 13);
+      this.lblWrapperStateValue.Size = new System.Drawing.Size(60, 15);
       this.lblWrapperStateValue.TabIndex = 5;
       this.lblWrapperStateValue.Text = "Unknown";
       // 
       // lblListenerState
       // 
       this.lblListenerState.AutoSize = true;
-      this.lblListenerState.Location = new System.Drawing.Point(8, 64);
+      this.lblListenerState.Location = new System.Drawing.Point(12, 79);
       this.lblListenerState.Name = "lblListenerState";
-      this.lblListenerState.Size = new System.Drawing.Size(47, 13);
+      this.lblListenerState.Size = new System.Drawing.Size(125, 18);
       this.lblListenerState.TabIndex = 8;
-      this.lblListenerState.Text = "Listener:";
+      this.lblListenerState.Text = "สถานะพอร์ตเชื่อมต่อ:";
       // 
       // lblServiceState
       // 
       this.lblServiceState.AutoSize = true;
-      this.lblServiceState.Location = new System.Drawing.Point(8, 21);
+      this.lblServiceState.Location = new System.Drawing.Point(12, 25);
       this.lblServiceState.Name = "lblServiceState";
-      this.lblServiceState.Size = new System.Drawing.Size(46, 13);
+      this.lblServiceState.Size = new System.Drawing.Size(125, 18);
       this.lblServiceState.TabIndex = 0;
-      this.lblServiceState.Text = "Service:";
+      this.lblServiceState.Text = "สถานะ TermService:";
       // 
       // lblWrapperState
       // 
       this.lblWrapperState.AutoSize = true;
-      this.lblWrapperState.Location = new System.Drawing.Point(8, 42);
+      this.lblWrapperState.Location = new System.Drawing.Point(12, 52);
       this.lblWrapperState.Name = "lblWrapperState";
-      this.lblWrapperState.Size = new System.Drawing.Size(51, 13);
+      this.lblWrapperState.Size = new System.Drawing.Size(125, 18);
       this.lblWrapperState.TabIndex = 4;
-      this.lblWrapperState.Text = "Wrapper:";
+      this.lblWrapperState.Text = "สถานะ Wrapper:";
       // 
       // mainMenu
       // 
@@ -449,7 +450,7 @@ namespace rdpWrapper {
             this.helpToolStripMenuItem});
       this.mainMenu.Location = new System.Drawing.Point(0, 0);
       this.mainMenu.Name = "mainMenu";
-      this.mainMenu.Size = new System.Drawing.Size(372, 24);
+      this.mainMenu.Size = new System.Drawing.Size(680, 24);
       this.mainMenu.TabIndex = 11;
       this.mainMenu.Text = "menuStrip1";
       // 
@@ -461,112 +462,120 @@ namespace rdpWrapper {
             this.toolStripMenuItem2,
             this.exitToolStripMenuItem});
       this.fileToolStripMenuItem.Name = "fileToolStripMenuItem";
-      this.fileToolStripMenuItem.Size = new System.Drawing.Size(37, 20);
-      this.fileToolStripMenuItem.Text = "File";
+      this.fileToolStripMenuItem.Size = new System.Drawing.Size(65, 20);
+      this.fileToolStripMenuItem.Text = "ไฟล์ (File)";
       // 
       // testToolStripMenuItem
       // 
       this.testToolStripMenuItem.Name = "testToolStripMenuItem";
       this.testToolStripMenuItem.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.T)));
-      this.testToolStripMenuItem.Size = new System.Drawing.Size(145, 22);
-      this.testToolStripMenuItem.Text = "Test";
+      this.testToolStripMenuItem.Size = new System.Drawing.Size(240, 22);
+      this.testToolStripMenuItem.Text = "ทดสอบการเชื่อมต่อ (Test RDP)";
       this.testToolStripMenuItem.Click += new System.EventHandler(this.btnTest_Click);
       // 
       // editWrapIniMenuItem
       // 
       this.editWrapIniMenuItem.Name = "editWrapIniMenuItem";
-      this.editWrapIniMenuItem.Size = new System.Drawing.Size(145, 22);
-      this.editWrapIniMenuItem.Text = "Edit \'wrap.ini\'";
+      this.editWrapIniMenuItem.Size = new System.Drawing.Size(240, 22);
+      this.editWrapIniMenuItem.Text = "แก้ไขไฟล์ \'rdpwrap.ini\' (Edit Ini)";
       this.editWrapIniMenuItem.Click += new System.EventHandler(this.btnEditWrapIni_Click);
       // 
       // toolStripMenuItem2
       // 
       this.toolStripMenuItem2.Name = "toolStripMenuItem2";
-      this.toolStripMenuItem2.Size = new System.Drawing.Size(142, 6);
+      this.toolStripMenuItem2.Size = new System.Drawing.Size(237, 6);
       // 
       // exitToolStripMenuItem
       // 
       this.exitToolStripMenuItem.Name = "exitToolStripMenuItem";
       this.exitToolStripMenuItem.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.W)));
-      this.exitToolStripMenuItem.Size = new System.Drawing.Size(145, 22);
-      this.exitToolStripMenuItem.Text = "Exit";
+      this.exitToolStripMenuItem.Size = new System.Drawing.Size(240, 22);
+      this.exitToolStripMenuItem.Text = "ออกจากโปรแกรม (Exit)";
       this.exitToolStripMenuItem.Click += new System.EventHandler(this.btnClose_Click);
       // 
       // toolsToolStripMenuItem
       // 
       this.toolsToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.apiStatusMenuItem,
+            this.toolStripMenuItem3,
             this.installMenuItem,
             this.uninstallMenuItem,
             this.restartServiceMenuItem,
             this.generateMenuItem,
-            this.toolStripMenuItem3,
             this.addUserToolStripMenuItem,
             this.fixMSUserMenuItem,
             this.manageUsersToolStripMenuItem,
             this.manageUsersoldToolStripMenuItem});
       this.toolsToolStripMenuItem.Name = "toolsToolStripMenuItem";
-      this.toolsToolStripMenuItem.Size = new System.Drawing.Size(46, 20);
-      this.toolsToolStripMenuItem.Text = "Tools";
+      this.toolsToolStripMenuItem.Size = new System.Drawing.Size(107, 20);
+      this.toolsToolStripMenuItem.Text = "เครื่องมือ (Tools)";
+      // 
+      // apiStatusMenuItem
+      // 
+      this.apiStatusMenuItem.Name = "apiStatusMenuItem";
+      this.apiStatusMenuItem.Size = new System.Drawing.Size(325, 22);
+      this.apiStatusMenuItem.Text = "ดูสถานะผ่าน REST API (Open API Status)";
+      this.apiStatusMenuItem.Click += new System.EventHandler(this.apiStatusMenuItem_Click);
       // 
       // installMenuItem
       // 
       this.installMenuItem.Name = "installMenuItem";
-      this.installMenuItem.Size = new System.Drawing.Size(251, 22);
-      this.installMenuItem.Text = "Insrall";
+      this.installMenuItem.Size = new System.Drawing.Size(325, 22);
+      this.installMenuItem.Text = "ติดตั้ง Wrapper (Install)";
       this.installMenuItem.Click += new System.EventHandler(this.btnInstall_Click);
       // 
       // uninstallMenuItem
       // 
       this.uninstallMenuItem.Name = "uninstallMenuItem";
-      this.uninstallMenuItem.Size = new System.Drawing.Size(251, 22);
-      this.uninstallMenuItem.Text = "Uninstall";
+      this.uninstallMenuItem.Size = new System.Drawing.Size(325, 22);
+      this.uninstallMenuItem.Text = "ถอนการติดตั้ง Wrapper (Uninstall)";
       this.uninstallMenuItem.Click += new System.EventHandler(this.btnInstall_Click);
       // 
       // restartServiceMenuItem
       // 
       this.restartServiceMenuItem.Name = "restartServiceMenuItem";
-      this.restartServiceMenuItem.Size = new System.Drawing.Size(251, 22);
-      this.restartServiceMenuItem.Text = "Restart service";
+      this.restartServiceMenuItem.Size = new System.Drawing.Size(325, 22);
+      this.restartServiceMenuItem.Text = "รีสตาร์ทบริการ RDP (Restart Service)";
       this.restartServiceMenuItem.Click += new System.EventHandler(this.btnRestartService_Click);
       // 
       // generateMenuItem
       // 
       this.generateMenuItem.Name = "generateMenuItem";
-      this.generateMenuItem.Size = new System.Drawing.Size(251, 22);
-      this.generateMenuItem.Text = "Generate \'wrap.ini\'";
+      this.generateMenuItem.Size = new System.Drawing.Size(325, 22);
+      this.generateMenuItem.Text = "สร้าง/อัปเดตไฟล์ ini (Generate Ini)";
       this.generateMenuItem.Click += new System.EventHandler(this.btnGenerate_Click);
       // 
       // toolStripMenuItem3
       // 
       this.toolStripMenuItem3.Name = "toolStripMenuItem3";
-      this.toolStripMenuItem3.Size = new System.Drawing.Size(248, 6);
+      this.toolStripMenuItem3.Size = new System.Drawing.Size(322, 6);
       // 
       // addUserToolStripMenuItem
       // 
       this.addUserToolStripMenuItem.Name = "addUserToolStripMenuItem";
-      this.addUserToolStripMenuItem.Size = new System.Drawing.Size(251, 22);
-      this.addUserToolStripMenuItem.Text = "Create RD user";
+      this.addUserToolStripMenuItem.Size = new System.Drawing.Size(325, 22);
+      this.addUserToolStripMenuItem.Text = "เพิ่มผู้ใช้ Remote Desktop (Add RDP User)";
       this.addUserToolStripMenuItem.Click += new System.EventHandler(this.addUserToolStripMenuItem_Click);
       // 
       // fixMSUserMenuItem
       // 
       this.fixMSUserMenuItem.Name = "fixMSUserMenuItem";
-      this.fixMSUserMenuItem.Size = new System.Drawing.Size(251, 22);
-      this.fixMSUserMenuItem.Text = "Fix Microsoft account local cache";
+      this.fixMSUserMenuItem.Size = new System.Drawing.Size(325, 22);
+      this.fixMSUserMenuItem.Text = "แก้ไขแคชบัญชี Microsoft Account";
       this.fixMSUserMenuItem.Click += new System.EventHandler(this.fixMSUserMenuItem_Click);
       // 
       // manageUsersToolStripMenuItem
       // 
       this.manageUsersToolStripMenuItem.Name = "manageUsersToolStripMenuItem";
-      this.manageUsersToolStripMenuItem.Size = new System.Drawing.Size(251, 22);
-      this.manageUsersToolStripMenuItem.Text = "Manage users";
+      this.manageUsersToolStripMenuItem.Size = new System.Drawing.Size(325, 22);
+      this.manageUsersToolStripMenuItem.Text = "จัดการผู้ใช้ Windows (Manage Users)";
       this.manageUsersToolStripMenuItem.Click += new System.EventHandler(this.manageUsersToolStripMenuItem_Click);
       // 
       // manageUsersoldToolStripMenuItem
       // 
       this.manageUsersoldToolStripMenuItem.Name = "manageUsersoldToolStripMenuItem";
-      this.manageUsersoldToolStripMenuItem.Size = new System.Drawing.Size(251, 22);
-      this.manageUsersoldToolStripMenuItem.Text = "Manage users (old)";
+      this.manageUsersoldToolStripMenuItem.Size = new System.Drawing.Size(325, 22);
+      this.manageUsersoldToolStripMenuItem.Text = "จัดการผู้ใช้ Windows แบบเดิม (control userpasswords2)";
       this.manageUsersoldToolStripMenuItem.Click += new System.EventHandler(this.manageUsersoldToolStripMenuItem_Click);
       // 
       // preferencesToolStripMenuItem
@@ -581,49 +590,49 @@ namespace rdpWrapper {
             this.themeMenuItem,
             this.showLogToolStripMenuItem});
       this.preferencesToolStripMenuItem.Name = "preferencesToolStripMenuItem";
-      this.preferencesToolStripMenuItem.Size = new System.Drawing.Size(80, 20);
-      this.preferencesToolStripMenuItem.Text = "Preferences";
+      this.preferencesToolStripMenuItem.Size = new System.Drawing.Size(125, 20);
+      this.preferencesToolStripMenuItem.Text = "การตั้งค่า (Preferences)";
       // 
       // storeSeiingsInFileToolStripMenuItem
       // 
       this.storeSeiingsInFileToolStripMenuItem.Name = "storeSeiingsInFileToolStripMenuItem";
-      this.storeSeiingsInFileToolStripMenuItem.Size = new System.Drawing.Size(245, 22);
-      this.storeSeiingsInFileToolStripMenuItem.Text = "Store settings in file";
+      this.storeSeiingsInFileToolStripMenuItem.Size = new System.Drawing.Size(310, 22);
+      this.storeSeiingsInFileToolStripMenuItem.Text = "จัดเก็บการตั้งค่าลงไฟล์ (Portable mode)";
       // 
       // wrapperToInstallMenuItem
       // 
       this.wrapperToInstallMenuItem.Name = "wrapperToInstallMenuItem";
-      this.wrapperToInstallMenuItem.Size = new System.Drawing.Size(245, 22);
-      this.wrapperToInstallMenuItem.Text = "Preferred wrapper";
+      this.wrapperToInstallMenuItem.Size = new System.Drawing.Size(310, 22);
+      this.wrapperToInstallMenuItem.Text = "ประเภท Wrapper ที่จะติดตั้ง (Preferred Wrapper)";
       // 
       // showAntivirusWarnMenuItem
       // 
       this.showAntivirusWarnMenuItem.Name = "showAntivirusWarnMenuItem";
-      this.showAntivirusWarnMenuItem.Size = new System.Drawing.Size(245, 22);
-      this.showAntivirusWarnMenuItem.Text = "Show antivirus warning";
+      this.showAntivirusWarnMenuItem.Size = new System.Drawing.Size(310, 22);
+      this.showAntivirusWarnMenuItem.Text = "แสดงการแจ้งเตือนแอนติไวรัส";
       // 
       // addDefenderExclusionMenuItem
       // 
       this.addDefenderExclusionMenuItem.Name = "addDefenderExclusionMenuItem";
-      this.addDefenderExclusionMenuItem.Size = new System.Drawing.Size(245, 22);
-      this.addDefenderExclusionMenuItem.Text = "Add Defender exclusion";
+      this.addDefenderExclusionMenuItem.Size = new System.Drawing.Size(310, 22);
+      this.addDefenderExclusionMenuItem.Text = "เพิ่มข้อยกเว้นใน Windows Defender อัตโนมัติ";
       // 
       // addFirewallRuleMenuItem
       // 
       this.addFirewallRuleMenuItem.Name = "addFirewallRuleMenuItem";
-      this.addFirewallRuleMenuItem.Size = new System.Drawing.Size(245, 22);
-      this.addFirewallRuleMenuItem.Text = "Set firewall rule on port changed";
+      this.addFirewallRuleMenuItem.Size = new System.Drawing.Size(310, 22);
+      this.addFirewallRuleMenuItem.Text = "เพิ่มกฎ Windows Firewall อัตโนมัติเมื่อเปลี่ยนพอร์ต";
       // 
       // toolStripMenuItem4
       // 
       this.toolStripMenuItem4.Name = "toolStripMenuItem4";
-      this.toolStripMenuItem4.Size = new System.Drawing.Size(242, 6);
+      this.toolStripMenuItem4.Size = new System.Drawing.Size(307, 6);
       // 
       // themeMenuItem
       // 
       this.themeMenuItem.Name = "themeMenuItem";
-      this.themeMenuItem.Size = new System.Drawing.Size(245, 22);
-      this.themeMenuItem.Text = "Themes";
+      this.themeMenuItem.Size = new System.Drawing.Size(310, 22);
+      this.themeMenuItem.Text = "ชุดรูปแบบ/ธีม (Themes)";
       // 
       // showLogToolStripMenuItem
       // 
@@ -631,8 +640,8 @@ namespace rdpWrapper {
       this.showLogToolStripMenuItem.CheckState = System.Windows.Forms.CheckState.Checked;
       this.showLogToolStripMenuItem.Name = "showLogToolStripMenuItem";
       this.showLogToolStripMenuItem.ShortcutKeys = System.Windows.Forms.Keys.F12;
-      this.showLogToolStripMenuItem.Size = new System.Drawing.Size(245, 22);
-      this.showLogToolStripMenuItem.Text = "Show log";
+      this.showLogToolStripMenuItem.Size = new System.Drawing.Size(310, 22);
+      this.showLogToolStripMenuItem.Text = "แสดงหน้าต่างบันทึก (Show Log)";
       // 
       // helpToolStripMenuItem
       // 
@@ -641,31 +650,31 @@ namespace rdpWrapper {
             this.checkFoNewVersionToolStripMenuItem,
             this.aboutToolStripMenuItem});
       this.helpToolStripMenuItem.Name = "helpToolStripMenuItem";
-      this.helpToolStripMenuItem.Size = new System.Drawing.Size(44, 20);
-      this.helpToolStripMenuItem.Text = "Help";
+      this.helpToolStripMenuItem.Size = new System.Drawing.Size(95, 20);
+      this.helpToolStripMenuItem.Text = "ช่วยเหลือ (Help)";
       // 
       // siteToolStripMenuItem
       // 
       this.siteToolStripMenuItem.Name = "siteToolStripMenuItem";
       this.siteToolStripMenuItem.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.F1)));
-      this.siteToolStripMenuItem.Size = new System.Drawing.Size(229, 22);
-      this.siteToolStripMenuItem.Text = "Site";
+      this.siteToolStripMenuItem.Size = new System.Drawing.Size(275, 22);
+      this.siteToolStripMenuItem.Text = "เว็บไซต์โครงการ (Project Website)";
       this.siteToolStripMenuItem.Click += new System.EventHandler(this.siteToolStripMenuItem_Click);
       // 
       // checkFoNewVersionToolStripMenuItem
       // 
       this.checkFoNewVersionToolStripMenuItem.Name = "checkFoNewVersionToolStripMenuItem";
       this.checkFoNewVersionToolStripMenuItem.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.U)));
-      this.checkFoNewVersionToolStripMenuItem.Size = new System.Drawing.Size(229, 22);
-      this.checkFoNewVersionToolStripMenuItem.Text = "Check fo new version";
+      this.checkFoNewVersionToolStripMenuItem.Size = new System.Drawing.Size(275, 22);
+      this.checkFoNewVersionToolStripMenuItem.Text = "ตรวจสอบเวอร์ชันใหม่ (Check for updates)";
       this.checkFoNewVersionToolStripMenuItem.Click += new System.EventHandler(this.checkFoNewVersionToolStripMenuItem_Click);
       // 
       // aboutToolStripMenuItem
       // 
       this.aboutToolStripMenuItem.Name = "aboutToolStripMenuItem";
       this.aboutToolStripMenuItem.ShortcutKeys = System.Windows.Forms.Keys.F1;
-      this.aboutToolStripMenuItem.Size = new System.Drawing.Size(229, 22);
-      this.aboutToolStripMenuItem.Text = "About";
+      this.aboutToolStripMenuItem.Size = new System.Drawing.Size(275, 22);
+      this.aboutToolStripMenuItem.Text = "เกี่ยวกับโปรแกรม (About)";
       this.aboutToolStripMenuItem.Click += new System.EventHandler(this.aboutToolStripMenuItem_Click);
       // 
       // toolStripMenuItem1
@@ -676,10 +685,10 @@ namespace rdpWrapper {
       // txtLog
       // 
       this.txtLog.Dock = System.Windows.Forms.DockStyle.Fill;
-      this.txtLog.Location = new System.Drawing.Point(0, 285);
+      this.txtLog.Location = new System.Drawing.Point(0, 372);
       this.txtLog.Name = "txtLog";
       this.txtLog.ReadOnly = true;
-      this.txtLog.Size = new System.Drawing.Size(372, 36);
+      this.txtLog.Size = new System.Drawing.Size(680, 208);
       this.txtLog.TabIndex = 0;
       this.txtLog.Text = "";
       // 
@@ -687,18 +696,18 @@ namespace rdpWrapper {
       // 
       this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
       this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-      this.ClientSize = new System.Drawing.Size(372, 321);
+      this.ClientSize = new System.Drawing.Size(680, 580);
       this.Controls.Add(this.txtLog);
       this.Controls.Add(this.gbxGeneralSettings);
       this.Controls.Add(this.gbxStatus);
       this.Controls.Add(this.mainMenu);
       this.MainMenuStrip = this.mainMenu;
       this.MaximizeBox = false;
-      this.MaximumSize = new System.Drawing.Size(388, 1994);
-      this.MinimumSize = new System.Drawing.Size(388, 259);
+      this.MaximumSize = new System.Drawing.Size(1200, 1994);
+      this.MinimumSize = new System.Drawing.Size(680, 480);
       this.Name = "MainForm";
       this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-      this.Text = "RDP Wrapper";
+      this.Text = "Vertical RDP INET";
       ((System.ComponentModel.ISupportInitialize)(this.numRDPPort)).EndInit();
       this.gbxGeneralSettings.ResumeLayout(false);
       this.gbxGeneralSettings.PerformLayout();
@@ -743,6 +752,7 @@ namespace rdpWrapper {
     private ToolStripSeparator toolStripMenuItem2;
     private ToolStripMenuItem exitToolStripMenuItem;
     private ToolStripMenuItem toolsToolStripMenuItem;
+    private ToolStripMenuItem apiStatusMenuItem;
     private ToolStripMenuItem helpToolStripMenuItem;
     private ToolStripMenuItem checkFoNewVersionToolStripMenuItem;
     private ToolStripSeparator toolStripMenuItem1;

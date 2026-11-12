@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "uRzhLPMsJ6E=",
+  "dgSpecHash": "SI35Onbi1Xg=",
   "success": true,
-  "projectFilePath": "C:\\Users\\RD\\Downloads\\rdpWrapper\\rdpWrapper\\rdpWrapper.csproj",
+  "projectFilePath": "C:\\Users\\RD\\Downloads\\wrapperRDPapp\\rdpWrapper\\rdpWrapper.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\RD\\.nuget\\packages\\costura.fody\\4.1.0\\costura.fody.4.1.0.nupkg.sha512",
     "C:\\Users\\RD\\.nuget\\packages\\fody\\6.9.3\\fody.6.9.3.nupkg.sha512",

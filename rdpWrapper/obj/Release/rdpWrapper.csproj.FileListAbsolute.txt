@@ -9,3 +9,14 @@ C:\Users\RD\Downloads\rdpWrapper\rdpWrapper\obj\Release\rdpWrapper.csproj.CoreCo
 C:\Users\RD\Downloads\rdpWrapper\rdpWrapper\obj\Release\rdpWrapper.csproj.Fody.CopyLocal.cache
 C:\Users\RD\Downloads\rdpWrapper\rdpWrapper\obj\Release\rdpWrapper.csproj.Fody.RuntimeCopyLocal.cache
 C:\Users\RD\Downloads\rdpWrapper\rdpWrapper\obj\Release\rdpWrapper.exe
+C:\Users\RD\Downloads\wrapperRDPapp\rdpWrapper\obj\Release\rdpWrapper.csproj.AssemblyReference.cache
+C:\Users\RD\Downloads\wrapperRDPapp\rdpWrapper\obj\Release\rdpWrapper.InputForm.resources
+C:\Users\RD\Downloads\wrapperRDPapp\rdpWrapper\obj\Release\rdpWrapper.MainForm.resources
+C:\Users\RD\Downloads\wrapperRDPapp\rdpWrapper\obj\Release\rdpWrapper.csproj.GenerateResource.cache
+C:\Users\RD\Downloads\wrapperRDPapp\rdpWrapper\obj\Release\rdpWrapper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RD\Downloads\wrapperRDPapp\rdpWrapper\obj\Release\rdpWrapper.csproj.CoreCompileInputs.cache
+C:\Users\RD\Downloads\wrapperRDPapp\rdpWrapper\obj\Release\rdpWrapper.exe
+C:\Users\RD\Downloads\wrapperRDPapp\rdpWrapper\bin\rdpWrapper.exe.config
+C:\Users\RD\Downloads\wrapperRDPapp\rdpWrapper\bin\rdpWrapper.exe
+C:\Users\RD\Downloads\wrapperRDPapp\rdpWrapper\obj\Release\rdpWrapper.csproj.Fody.CopyLocal.cache
+C:\Users\RD\Downloads\wrapperRDPapp\rdpWrapper\obj\Release\rdpWrapper.csproj.Fody.RuntimeCopyLocal.cache

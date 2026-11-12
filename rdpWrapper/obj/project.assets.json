@@ -349,8 +349,8 @@
       "Costura.Fody >= 4.1.0",
       "Fody >= 6.9.3",
       "Microsoft.CSharp >= 4.7.0",
-      "SergiyE.Common >= 1.*",
-      "SergiyE.Common.UI >= 1.*",
+      "SergiyE.Common >= 1.0.9577",
+      "SergiyE.Common.UI >= 1.0.9577",
       "System.Data.DataSetExtensions >= 4.5.0"
     ]
   },
@@ -360,11 +360,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\RD\\Downloads\\rdpWrapper\\rdpWrapper\\rdpWrapper.csproj",
+      "projectUniqueName": "C:\\Users\\RD\\Downloads\\wrapperRDPapp\\rdpWrapper\\rdpWrapper.csproj",
       "projectName": "rdpWrapper",
-      "projectPath": "C:\\Users\\RD\\Downloads\\rdpWrapper\\rdpWrapper\\rdpWrapper.csproj",
+      "projectPath": "C:\\Users\\RD\\Downloads\\wrapperRDPapp\\rdpWrapper\\rdpWrapper.csproj",
       "packagesPath": "C:\\Users\\RD\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\RD\\Downloads\\rdpWrapper\\rdpWrapper\\obj\\",
+      "outputPath": "C:\\Users\\RD\\Downloads\\wrapperRDPapp\\rdpWrapper\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\RD\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -416,11 +416,11 @@
           },
           "SergiyE.Common": {
             "target": "Package",
-            "version": "[1.*, )"
+            "version": "[1.0.9577, )"
           },
           "SergiyE.Common.UI": {
             "target": "Package",
-            "version": "[1.*, )"
+            "version": "[1.0.9577, )"
           },
           "System.Data.DataSetExtensions": {
             "target": "Package",
